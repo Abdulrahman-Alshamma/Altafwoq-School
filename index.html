@@ -1,0 +1,938 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدرسة التفوق</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+    *{
+        overflow-x: hidden;
+        scroll-behavior: smooth;
+    }
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #f5f0f0;
+        margin: 0;
+        padding: 0;
+        direction: rtl;
+        overflow-x: hidden;
+    }
+
+
+    .header1 {
+    background-color: #052a3d;
+    color: white;
+    text-align: center;
+    padding: 21px 0;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    z-index: 100;
+    border-bottom-left-radius: 40px;
+    width: 100%;
+    position: fixed;
+    margin-top: 0px;
+    box-shadow: 0px 3px 20px 1px black;
+}
+
+.logo{
+    font-size: 29px;
+    margin-right: 100px;
+    font-family: dubai;
+    color: rgb(232, 251, 112);
+    transform: translate(0%,44%);
+    transition: transform 0.7s ease;
+    cursor: pointer;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin-left: 70px;
+    overflow: hidden;
+}
+nav ul li {
+    color: white;
+    display: inline;
+    overflow: hidden;
+}
+nav ul li a {
+    font-size: 17.7px;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 5px;
+    transition: 1s ease ;
+}
+nav ul li a:hover{
+    color: rgb(232, 251, 112);
+    font-size: 18.6px;
+}
+
+
+.container1 {
+        max-width: 100%;
+        height: 100%;
+        padding: 30px;
+        background-color: #052a3d;
+        margin: 50px auto;
+        text-align: center;
+        overflow-y: hidden;
+    }
+    .line1{
+        width: 170%;
+        height: 140px;
+        background-color: #f5f0f0;
+        rotate: -4deg;
+        margin-top: -80px;
+        margin-right: -50px;
+    }
+    .title1 {
+        font-size: 50px;
+        font-weight: 600;
+        color: rgb(232, 251, 112);
+        direction: rtl;
+        margin-top: 180px;
+        transform: translate(150%,-50%);
+        transition: transform 1s ease;
+    }
+    .title11 {
+        font-size: 40px;
+        font-weight: 400;
+        color: #fff;
+        direction: rtl;
+        transform: translate(150%,-50%);
+        transition: transform 1.2s ease;
+    }
+    .text1{
+        color: rgb(140, 223, 251);
+        font-size: 25px;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        
+        transform: translate(150%,-50%);
+        transition: transform 1.4s ease;
+    }
+    .btn1{
+        width: 220px;
+        height: 72px;
+        border: none;
+        border-radius: 50px;
+        font-size: 29px;
+        font-family: dubai;
+        color: #052a3d;
+        background-color: rgb(232, 251, 112);
+        margin-top: 50px;
+        transition: 1.7s ease;
+        transform: translate(350%,-50%);
+    }
+    .btn1:hover{
+        scale: 1.03;
+    }
+
+.slider{
+    height: 250px;
+    margin: auto;
+    margin-top: 30px;
+    position: relative;
+    width: 90%;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+.slide-track{
+    display: flex;
+    width: calc(300px * 18);
+    animation: scrool 20s linear infinite;
+}
+.slide-track:hover{
+    animation-play-state: paused;
+}
+
+@keyframes scrool {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(300px * 3));
+    }
+}
+.slide{
+    height: 200px;
+    width: 250px;
+    display: flex;
+    align-items: center;
+    padding: 15px;
+}
+.imgs{
+    width: 100%;
+    transition:  1.6s ease;
+    border: none;
+    border-radius: 10px;
+}
+.imgs:hover{
+    scale: 1.1;
+    box-shadow: rgb(140, 223, 251) 0px 0px 5px 1px;
+}
+
+.slider::before,
+.slider::after{
+    background: linear-gradient(to right, #052a3d 0%, rgba(255,255,255,0) 100%);
+    content: '';
+    height: 100%;
+    position: absolute;
+    width: 15%;
+    z-index: 2;
+}
+.slider::before{
+    left: 0;
+    top: 0;
+}
+.slider::after{
+    right: 0;
+    top: 0;
+    transform: rotate(180deg);
+}
+
+.social-container{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  overflow: hidden;
+  height: 70px;
+  margin-top: 40px;
+  margin-bottom: 50px;
+  background-color: #052a3d;
+  border-radius: 50px;
+}
+.social-btn-facebook{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  color: white;
+  font-size: 24px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.social-btn-facebook:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    background: #1877F2;
+}
+.social-btn-instagram{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  color: white;
+  font-size: 24px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.social-btn-instagram:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    background:   linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);;
+}
+.social-btn-whatsapp{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  color: white;
+  font-size: 24px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.social-btn-whatsapp:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    background: #25D366;
+}
+.social-btn-telegram{
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  color: white;
+  font-size: 24px;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.social-btn-telegram:hover{
+    transform: scale(1.1);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    background: #0088cc;
+}
+
+
+
+
+
+    .container2 {
+    justify-content: center;
+    direction:ltr;
+    height: 100%;
+    overflow-y: hidden;
+    margin-top: -50px;
+}
+.about {
+    flex: 1;
+    padding: 20px;
+}
+.profile-pic {
+    flex: 1;
+    text-align: center;
+    margin-top: 55px;
+}
+.imglogo {
+    max-width: 100%;
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+}
+.title2 {
+        font-size: 44px;
+        font-weight: 600;
+        margin-top: 30px;
+        color: #052a3d;
+        direction: rtl;
+        transform: translateY(90%);
+        transition: transform 1s ease;
+        opacity: 10;
+    }
+    .text2 {
+        font-size: 19px;
+        color: #052a3d;
+        direction: rtl;
+        letter-spacing: 0.6px;
+        transform: translateY(90%);
+        transition: transform 1s ease;
+        opacity: 10;
+    }
+    .card-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;
+  padding-bottom: 20px;
+  overflow-y: hidden;
+}
+.card{
+  position: relative;
+  width: 380px;
+  height: 230px;
+  background: linear-gradient(100deg,#052a3d,#0c4968);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+.card:hover{
+  transform: scale(1.05);
+}
+.card-content {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgb(140, 223, 251);
+  color: #052a3d;
+  padding: 0px;
+  text-align: center;
+  transition: top 0.3s ease;
+  cursor: pointer;
+}
+.card:hover .card-content {
+  top: 0;
+}
+.out-card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(232, 251, 112);
+    font-size: 26px;
+    font-family: Tahoma, Verdana, sans-serif;
+    padding-top: 30px;
+}
+.linec{
+  border-top: 4.4px solid rgb(232, 251, 112);
+  border-radius: 20px;
+  width: 72px;
+  position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, 800%);
+    transition: transform 1s ease;
+}
+.title-resalah{
+    font-size: 25px;
+    font-weight: 700;
+    padding-top: 20px;
+}
+.resalah{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 19px;
+}
+
+
+
+    .container3{
+        max-width: 100%;
+        height: 350px;
+        margin-bottom: 40px;
+        padding: 20px;
+        background-color: #052a3d;
+        margin: 50px auto;
+        text-align: center;
+        overflow-y: hidden;
+    }
+    .header2{
+  background-color: #0b3347;
+  width: 100%;
+  height: 100px;
+  overflow: hidden;
+  border-top-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  margin-top: 20px;
+}
+.text3{
+  color: rgb(232, 251, 112);
+  font-size: 22px;
+  font-family: dubai;
+  transform: translateX(400%);
+  transition: transform 1.6s ease;
+  display: none;
+}
+.amazing-button {
+      background: linear-gradient(45deg, rgb(140, 223, 251), rgb(108, 129, 226));
+      color: white;
+      padding: 15px 30px;
+      font-size: 18px;
+      font-weight: bold;
+      border: none;
+      border-radius: 50px;
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-transform: uppercase;
+      margin-top: 40px;
+    }
+    .amazing-button:hover {
+      background: linear-gradient(45deg, rgb(108, 129, 226), rgb(140, 223, 251));
+      transform: scale(1.1);
+      box-shadow: 0 12px 20px rgba(0, 0, 0, 0.3);
+    }
+    .amazing-button:active {
+      transform: scale(1);
+      box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+    }
+
+
+      .title4{
+        font-size: 40px;
+        font-weight: 600;
+        color: #052a3d;
+        direction: rtl;
+        text-align: center;
+        margin-top: -30px;
+    }
+    .text4{
+        font-size: 17px;
+        color: #052a3d;
+    }
+    .tell{
+        height: 350px;
+    }
+    .feedback-input {
+  color:#052a3d;
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight:500;
+  font-size: 16px;
+  border-radius: 5px;
+  line-height: 22px;
+  background-color: transparent;
+  border:2px solid #052a3d;
+  transition: all 0.3s;
+  padding: 13px;
+  margin-bottom: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  outline:0;
+}
+.feedback-input:focus { border:2px solid #86949b; }
+textarea {
+  height: 150px;
+  line-height: 150%;
+  resize:vertical;
+}
+[type="submit"] {
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+  width: 100%;
+  background:#052a3d;
+  border-radius:7px;
+  border:0;
+  cursor:pointer;
+  color:snow;
+  font-size:24px;
+  padding-top:10px;
+  padding-bottom:10px;
+  transition: all 0.3s;
+  margin-top:-4px;
+  font-weight:700;
+}
+
+    .line2{
+        width: 170%;
+        height: 140px;
+        background-color: #f5f0f0;
+        rotate: -4deg;
+        margin-top: -80px;
+        margin-right: -50px;
+    }
+    .section {
+        max-width: 1010px;
+        height: 100%;
+        margin: 50px auto;
+        padding: 20px;
+    }
+    .tellphonet{
+        color: rgb(232, 251, 112);
+        font-size: 22px;
+        font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+    footer {
+        background-color: #052a3d;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+      bottom: 0px;
+      left: 0;
+      width: 100%;
+    }
+    .me{
+        color:rgb(232, 251, 112) ;
+        cursor: pointer;
+        transition: 1s ease;
+    }
+    .me:hover{
+        transform: scale(1.02);
+    }
+
+
+
+
+
+
+
+
+@media screen and (max-width: 1200px) {
+    .logo{
+        margin-right: 70px;
+    }
+    nav ul{
+        margin-left: 58px;
+    }
+}
+@media screen and (max-width: 970px){
+}
+@media screen and (max-width: 900px) {
+    .logo{
+        margin-right: 49px;
+    }
+    nav ul{
+        margin-left: 40px;
+    }
+}
+@media screen and (max-width: 800px) {
+    .logo{
+        margin-right: 42px;
+    }
+    nav ul {
+        font-size: 16px;
+        margin-left: 25px;
+    }
+    .Mywork{
+        height: 100%;
+    }
+    .container2{
+        height: 100%;
+    }
+    .cards-container {
+          flex-direction: column;
+          align-items: center;
+        }
+        .card {
+          width: 80%;
+          margin-bottom: 10px;
+        }
+}
+@media screen and (max-width: 700px) {
+    .logo{
+        margin-right: 35px;
+    }
+    nav ul {
+        font-size: 16px;
+        margin-left: 2px;
+    }
+    .container2 {
+        flex-direction: column;
+    }
+}
+@media screen and (max-width: 600px) {
+    .logo{
+        margin-right: 23px;
+    }
+    nav ul {
+        margin-left: 70px;
+    }
+    nav ul li {
+        display: block;
+        margin: 4px;
+    }
+}
+@media screen and (max-width: 450px) {
+    header{
+        margin-top: -20px;
+    }
+.logo{
+        margin-right: 19px;
+        font-size: 26px;
+    }
+    nav ul {
+        margin-left: 70px;
+        font-size: 14.7px;
+        overflow: hidden;
+    }
+    nav ul li {
+        display: block;
+        margin: 4px;
+    }
+    .text3{
+        font-size: 19px;
+    }
+}
+@media screen and (max-width: 400px){
+    .title1{
+        font-size: 44px;
+    }
+        .title11{
+        font-size: 35px;
+        margin-top: 30px;
+    }
+    .tellphonet{
+        font-size: 20px;
+    }
+}
+@media screen and (max-width: 350px){
+    .title1{
+        font-size: 42px;
+    }
+        .title11{
+        font-size: 30px;
+    }
+        .text3{
+        font-size: 17.5px;
+    }
+        .tellphonet{
+        font-size: 17px;
+    }
+}
+
+#btn{
+      width: 45px;
+      height: 45px;
+      background-color: black;
+      border: none;
+      border-radius: 50%;
+      opacity: 0.98;
+      font-size: 20px;
+      position: fixed;
+      bottom: 10px;
+      right: 10px;
+      display: none;
+      transition: 0.4s ease;
+  }
+  #btn:hover{
+      transform: scale(1.05);
+      background-color: black;
+      opacity: 2;
+  }
+
+
+
+
+
+
+
+
+
+</style>
+</head>
+<body id="body" onload="title1()">
+<header class="header1" id="header1">
+    <div class="logo" id="logo">مدرسة التفوق</div>
+    <nav>
+        <ul>
+            <li><a href="#home">الصفحة الرئيسية</a></li>
+            <li><a href="#about">عن المدرسة</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+    </nav>
+</header>
+<div class="deleteclick" id="deleteclick">
+<div class="container1" id="home">
+    <p class="title1" id="title1">مدرسة التفوق..</p>
+    <p class="title11" id="title11"> نلهم العقول ونصنع المستقبل بإبداعٍ وتميّز لا يعرف الحدود !</p>
+    <p class="text1" id="text1">جودة التعليم وخبرة السنين.</p>
+    <button class="btn1" id="btn1" onclick="btn1()">سجّل الآن</button>
+
+    <div class="slider">
+        <div class="slide-track">
+            <div class="slide">
+                    <img width="512" alt="Pataskala Elementary School" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" class="imgs"></div>
+                <div class="slide">
+                    <img width="512" alt="Pataskala Elementary School" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" class="imgs"></div>
+                <div class="slide">
+                    <img width="512" alt="Pataskala Elementary School" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" class="imgs"></div>
+                <div class="slide">
+                    <img width="512" alt="Pataskala Elementary School" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" class="imgs"></div>
+                <div class="slide">         
+                    <img width="512" alt="Pataskala Elementary School" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" class="imgs"></div>
+                <div class="slide">
+                    <img width="512" alt="Pataskala Elementary School" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" class="imgs"></div>
+                <div class="slide">
+                    <img width="512" alt="Pataskala Elementary School" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" class="imgs"></div>
+                <div class="slide">
+                    <img width="512" alt="Pataskala Elementary School" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" class="imgs"></div>
+                <div class="slide">
+                    <img width="512" alt="Pataskala Elementary School" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" class="imgs"></div>
+                <div class="slide">
+                    <img width="512" alt="Pataskala Elementary School" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" class="imgs"></div>
+
+        </div>
+      </div>
+      
+      <div class="social-container">
+        <a href="https://facebook.com/yourprofile" target="_blank" class="social-btn-facebook" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://instagram.com/yourprofile" target="_blank" class="social-btn-instagram" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://wa.me/yourphonenumber" target="_blank" class="social-btn-whatsapp" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://t.me/yourusername" target="_blank" class="social-btn-telegram" aria-label="Telegram">
+          <i class="fab fa-telegram-plane"></i>
+        </a>
+      </div>
+
+</div>
+
+
+<div class="line1" id="about"></div>
+
+<div class="container2">
+    <div class="about">
+        <p class="title2" id="title2">من نحن</p>
+        <p class="text2" id="text2">مدرستنا بيئة تعليمية تخدم الطلبة من الروضة إلى الصف الثاني عشر في سوريا و تتميز مدرستنا بمنهجها القوي المتكامل الذي يُعد الطالب لمستقبل ناجح مبني على تعزيز القيم الأخلاقية والعلمية.<br>
+            نسعى لتوفير بيئة تعليمية آمنة ومحفزة تدعم تنمية مهارات التفكير والإبداع ومهارات القرن الحادي والعشرين لدى كل طالب.</p>
+    <div class="profile-pic">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Pataskala_Elementary_School.jpg/512px-Pataskala_Elementary_School.jpg?20120909224653" alt="Profile Picture" class="imglogo">
+    </div>
+    </div>
+
+    <div class="card-container">
+        <div class="card">
+            <p class="out-card">الرؤية</p>
+            <div class="linec" id="linec1"></div>
+          <div class="card-content">
+            <h2 class="title-resalah">الرؤية</h2>
+            <p class="resalah">نسعى لأن تكون مدرستنا منارة تعليمية تلهم الطلبة للإبداع والتميز, وتنمي فيهم روح المبادرة والمسؤولية ليصبحوا قادة المستقبل من خلال بيئة تعليمية تواكب تطورات العصر</p>
+          </div>
+        </div>
+        <div class="card">
+            <p class="out-card">الرسالة</p>
+            <div class="linec" id="linec2"></div>
+          <div class="card-content">
+            <h2 class="title-resalah">الرسالة</h2>
+            <p class="resalah">توفير بيئة تعليمية آمنة وشاملة تُمكّن الطلاب من اكتساب المعرفة والمهارات والقيم مع تعزيز التفكير العلمي والنمو الشخصي والاجتماعي ليصبحوا مواطنين قادرين على خدمة مجتمعهم والمساهمة في تطويره</p>
+          </div>
+        </div>
+        <div class="card">
+            <p class="out-card">القيم</p>
+            <div class="linec" id="linec3"></div>
+          <div class="card-content">
+            <h2 class="title-resalah">القيم</h2>
+            <p class="resalah">الابتكار- النزاهة - المعاصرة- التميز</p>
+          </div>
+        </div>
+    </div>
+    <div class="line3" id="container3"></div>
+</div>
+
+        <div class="container3">
+            <header class="header2">
+                <p class="text3" id="text3">📢  تم فتح التسجيل...<br> سارع بطلب التسجيل عن بُعد في مدرسة التفوق</p>
+              </header>
+              <button class="amazing-button" id="amazing-button" onclick="animate4()">سجل معنا الآن</button>
+        </div>
+
+    <div class="line2" id="contact"></div>
+    <div class="section" id="contact">
+        <p class="title4">تواصل معنا</p>
+        <p class="text4">للتواصل أو للاستشارة :</p>
+
+        <div class="tell">
+            <form action="https://formsubmit.co/" method="post"> 
+              <input name="name" type="text" class="feedback-input" placeholder="الاسم" />   
+              <input name="email" type="text" class="feedback-input" placeholder="البريد الالكتروني" />
+              <textarea name="text" class="feedback-input" placeholder="الرسالة"></textarea>
+              <input type="submit" value="إرسال">
+            </form>
+</div>
+<div class="social-container">
+    <a href="https://facebook.com/yourprofile" target="_blank" class="social-btn-facebook" aria-label="Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://instagram.com/yourprofile" target="_blank" class="social-btn-instagram" aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://wa.me/yourphonenumber" target="_blank" class="social-btn-whatsapp" aria-label="WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="https://t.me/yourusername" target="_blank" class="social-btn-telegram" aria-label="Telegram">
+      <i class="fab fa-telegram-plane"></i>
+    </a>
+  </div>
+  <div class="social-container">
+    <p class="tellphonet">للتواصل : 9999999999+</p> <p class="tellphonet">أو 999599999+</p>
+  </div>
+    </div>
+</div>
+</div>
+
+<footer id="footer">
+    <p>© 2025 - جميع الحقوق محفوظة</p>
+    <p class="me">Designed by Abdulrahman Alshammaa</p>
+</footer>
+<button id="btn" style="display: block;">⬆️</button>
+
+
+
+
+
+
+
+
+
+
+
+<script>
+            let btn = document.getElementById('btn')
+            onscroll = function(){
+                if(scrollY >= 260)
+                {
+                    btn.style.display = 'block';
+                }
+                else{
+                    btn.style.display = 'none';
+                }
+            }
+            btn.onclick = function(){
+                scroll({
+            left:0,
+            top:0,
+            behavior:"smooth"
+                })
+            };
+
+            function title1() {
+        document.getElementById('logo').style.transform = "translate(0%, 0%)"
+        document.getElementById('title1').style.transform = "translate(0%, -50%)"
+        document.getElementById('title11').style.transform = "translate(0%, -50%)"
+        document.getElementById('text1').style.transform = "translate(0%, -50%)"
+        document.getElementById('btn1').style.transform = "translate(0%, -50%)"
+      }
+      function btn1() {
+  const targetElement = document.getElementById('container3');
+  const targetPosition = targetElement.offsetTop;
+
+  window.scrollTo({
+    top: targetPosition,
+    behavior: 'smooth'
+  });
+}
+
+const animate1 = document.getElementById('text22');
+       window.addEventListener('scroll' , () => {
+          if(window.scrollY >= 650){
+        document.getElementById('title2').style.transform = "translate(0%)"
+        document.getElementById('text2').style.transform = "translate(0%)"
+        document.getElementById('title2').style.opacity = "100"
+        document.getElementById('text2').style.opacity = "100"
+       }
+      })
+      const animate2 = document.getElementById('text22');
+       window.addEventListener('scroll' , () => {
+          if(window.scrollY >= 1400){
+        document.getElementById('linec1').style.transform = "translate(-50% , -50%)"
+        document.getElementById('linec2').style.transform = "translate(-50% , -50%)"
+        document.getElementById('linec3').style.transform = "translate(-50% , -50%)"
+       }
+      })
+
+      const animate3 = document.getElementById('text21');
+       window.addEventListener('scroll' , () => {
+          if(window.scrollY >= 1690){
+        document.getElementById('text3').style.transform = "translate(0%)"
+        document.getElementById('text3').style.display = "block"
+       }else{
+        document.getElementById('text3').style.transform = "translate(400%)"
+        document.getElementById('text3').style.display = "block"
+       }
+      })
+
+function animate4() {
+  document.getElementById("deleteclick").style.display = "none";
+  document.getElementById("footer").style.position = "fixed";
+}
+
+      function btn2() {
+  document.getElementById("allcv").style.display = "none";
+  document.getElementById("quiz").style.display = "block";
+  document.getElementById("btn3").style.display = "block";
+}
+      function btn4() {
+  document.getElementById("allcv").style.display = "none";
+  document.getElementById("cv").style.display = "flex";
+  document.getElementById("btn33").style.display = "block";
+}
+      function btn6() {
+  document.getElementById("allcv").style.display = "none";
+  document.getElementById("Logo").style.display = "flex";
+  document.getElementById("btn333").style.display = "block";
+  document.getElementById("body").style.background = "white";
+}
+
+
+
+
+</script>
+
+</body>
+</html>
+
